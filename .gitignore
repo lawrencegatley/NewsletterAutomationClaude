@@ -1,0 +1,21 @@
+# Secrets & credentials
+.env
+credentials.json
+token.json
+token_gmail.json
+
+# Temporary / generated files
+.tmp/
+__pycache__/
+*.pyc
+*.pyo
+
+# Python virtualenv
+.venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Claude Code local settings
+.claude/
